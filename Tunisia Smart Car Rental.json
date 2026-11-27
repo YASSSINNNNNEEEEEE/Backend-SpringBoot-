@@ -1,0 +1,275 @@
+{
+  "info": {
+    "_postman_id": "61969b5f-b8a9-426c-9231-6a99a2a87f2a",
+    "name": "TSCR",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48936510",
+    "_collection_link": "https://go.postman.co/collection/48936510-61969b5f-b8a9-426c-9231-6a99a2a87f2a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Signup Client",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nom\": \"Ben Ali\",\r\n  \"prenom\": \"Sami\",\r\n  \"email\": \"sami@test.com\",\r\n  \"motDePasse\": \"1234\",\r\n  \"telephone\": \"22123456\",\r\n  \"role\": \"CLIENT\",\r\n  \"numeroPermis\": \"PERM12345\",\r\n  \"adresse\": \"Bizerte, Tunisie\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "signup"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Signup Agence",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nom\": \"Trabelsi\",\r\n  \"prenom\": \"Ahmed\",\r\n  \"email\": \"agence@test.com\",\r\n  \"motDePasse\": \"1234\",\r\n  \"telephone\": \"71123456\",\r\n  \"role\": \"AGENCE\",\r\n  \"nomAgence\": \"Rent Car Bizerte\",\r\n  \"ville\": \"Bizerte\",\r\n  \"siteWeb\": \"www.rentcar.tn\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "signup"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lire les utilisateurs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/auth/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lire clients",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/auth/clients",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "clients"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lire agences",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/auth/agences",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "agences"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Modifier client",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nom\": \"Ben Ali\",\r\n  \"prenom\": \"Sami\",\r\n  \"email\": \"sami.new@test.com\",\r\n  \"telephone\": \"22999999\",\r\n  \"motDePasse\": \"\",\r\n  \"numeroPermis\": \"PERM99999\",\r\n  \"adresse\": \"Tunis, Tunisie\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/users/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "auth",
+            "users",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Ajouter Vehicules",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"marque\": \"Peugeot\",\r\n  \"modele\": \"208\",\r\n  \"immatriculation\": \"123 TUN 4567\",\r\n  \"photoUrl\": \"https://example.com/208.jpg\",\r\n  \"prixParJour\": 80,\r\n  \"ville\": \"Bizerte\",\r\n  \"carburant\": \"Essence\",\r\n  \"transmission\": \"Manuelle\",\r\n  \"agenceId\": 2,\r\n  \"reduction\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vehicules",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vehicules"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lire vehicule par id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/vehicules/20",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vehicules",
+            "20"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Creer reservation",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"vehiculeId\": 22,\r\n  \"clientId\": 17,\r\n  \"dateDebut\": \"2026-12-01\",\r\n  \"dateFin\": \"2026-12-05\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/reservations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Refuser reservation",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"statut\": \"REFUSEE\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/reservations/1/statut",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservations",
+            "1",
+            "statut"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
